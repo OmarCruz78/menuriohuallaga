@@ -155,7 +155,7 @@ $('sort').addEventListener('change',()=>{if(data)renderDishes();});
 $('open-cart').addEventListener('click',()=>{$('cart-dialog').showModal();});
 $('mobile-open').addEventListener('click',()=>{$('cart-dialog').showModal();});
 $('clear').addEventListener('click',()=>{cart={};save();renderCart();cardUpdates.forEach(update=>update());$('order-feedback').hidden=true;$('reopen-whatsapp').removeAttribute('href');});
-$('copy').addEventListener('click',copySelection);
+
 async function load(){
  try{const response=await fetch('data/menu.json');if(!response.ok)throw new Error(response.status);data=await response.json();
  dishes=data.categories.flatMap(c=>c.dishes.map(d=>({...d,category:c})));
