@@ -127,7 +127,8 @@ function cartList(){return Object.entries(cart).flatMap(([key,qty])=>{const [id,
 function renderCart(){
  const list=cartList(), qty=list.reduce((s,x)=>s+x.qty,0),total=list.reduce((s,x)=>s+x.qty*x.dish.price,0);
  $('badge').textContent=qty;$('open-cart').setAttribute('aria-label',t('selection')+' ('+qty+')');$('mobile-total').textContent=qty+' · '+money(total);$('mobile-cart').hidden=!qty;$('cart-total').textContent=money(total);
- $('copy').disabled=$('clear').disabled=!qty;document.querySelector('#order-form button[type=submit]').disabled=!qty;$('copy-status').textContent='';
+ $('clear').disabled = !qty;
+document.querySelector('#order-form button[type=submit]').disabled = !qty;
  const target=$('cart-items');target.replaceChildren();
  if(!qty){target.append(element('p','empty',t('emptyCart')));$('order-feedback').hidden=true;return;}
  for(const {dish:d,v,qty:q} of list){
