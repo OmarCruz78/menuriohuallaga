@@ -35,7 +35,10 @@
             "en": "Rice, Amazonian spices and 1/8 of a hen, cooked in bijao leaves."
           },
           "variants": [],
-          "source": "regional.webp"
+          "source": "regional.webp",
+          "featured": true,
+          "image": "images/platos/referencia-4.webp",
+          "imageReferential": true
         },
         {
           "id": "regional-03",
@@ -58,7 +61,10 @@
               "en": "Doncella catfish"
             }
           ],
-          "source": "regional.webp"
+          "source": "regional.webp",
+          "featured": true,
+          "image": "images/platos/referencia-3.webp",
+          "imageReferential": true
         },
         {
           "id": "regional-04",
@@ -81,7 +87,10 @@
               "en": "Tacacho"
             }
           ],
-          "source": "regional.webp"
+          "source": "regional.webp",
+          "featured": true,
+          "image": "images/platos/referencia-2.webp",
+          "imageReferential": true
         },
         {
           "id": "regional-05",
@@ -225,7 +234,10 @@
             "en": ""
           },
           "variants": [],
-          "source": "pescados.webp"
+          "source": "pescados.webp",
+          "featured": true,
+          "image": "images/platos/referencia-5.webp",
+          "imageReferential": true
         },
         {
           "id": "pescados-05",
@@ -385,7 +397,10 @@
             "en": ""
           },
           "variants": [],
-          "source": "carnes.webp"
+          "source": "carnes.webp",
+          "featured": true,
+          "image": "images/platos/referencia-1.webp",
+          "imageReferential": true
         },
         {
           "id": "carnes-03",
@@ -730,7 +745,10 @@
               "en": "Chalaca style"
             }
           ],
-          "source": "piqueos-pastas.webp"
+          "source": "piqueos-pastas.webp",
+          "featured": true,
+          "image": "images/platos/referencia-6.webp",
+          "imageReferential": true
         }
       ]
     },
@@ -1126,6 +1144,288 @@
           },
           "variants": [],
           "source": "regional-cont.webp"
+        }
+      ]
+    },
+    {
+      "id": "jugos",
+      "name": {
+        "es": "Jugos y refrescos",
+        "en": "Juices & fruit drinks"
+      },
+      "dishes": [
+        {
+          "id": "jugos-1-jarra",
+          "name": {
+            "es": "Cocona · jarra",
+            "en": "Cocona · pitcher"
+          },
+          "price": 18,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-1-media",
+          "name": {
+            "es": "Cocona · media jarra",
+            "en": "Cocona · half pitcher"
+          },
+          "price": 10,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-2-jarra",
+          "name": {
+            "es": "Maracuyá · jarra",
+            "en": "Passion fruit · pitcher"
+          },
+          "price": 18,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-2-media",
+          "name": {
+            "es": "Maracuyá · media jarra",
+            "en": "Passion fruit · half pitcher"
+          },
+          "price": 10,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-3-jarra",
+          "name": {
+            "es": "Aguajina · jarra",
+            "en": "Aguajina (aguaje fruit drink) · pitcher"
+          },
+          "price": 18,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-3-media",
+          "name": {
+            "es": "Aguajina · media jarra",
+            "en": "Aguajina (aguaje fruit drink) · half pitcher"
+          },
+          "price": 10,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-4-jarra",
+          "name": {
+            "es": "Camu camu · jarra",
+            "en": "Camu camu · pitcher"
+          },
+          "price": 18,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-4-media",
+          "name": {
+            "es": "Camu camu · media jarra",
+            "en": "Camu camu · half pitcher"
+          },
+          "price": 10,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        }
+      ]
+    },
+    {
+      "id": "cervezas",
+      "name": {
+        "es": "Cervezas",
+        "en": "Beers"
+      },
+      "dishes": [
+        {
+          "id": "cerveza-cristal-620",
+          "name": {
+            "es": "Cristal · 620 ml",
+            "en": "Cristal · 620 ml"
+          },
+          "price": 12,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "cerveza-cristal-270",
+          "name": {
+            "es": "Cristal · 270 ml",
+            "en": "Cristal · 270 ml"
+          },
+          "price": 7,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "cerveza-pilsen-620",
+          "name": {
+            "es": "Pilsen · 620 ml",
+            "en": "Pilsen · 620 ml"
+          },
+          "price": 12,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "cerveza-pilsen-270",
+          "name": {
+            "es": "Pilsen · 270 ml",
+            "en": "Pilsen · 270 ml"
+          },
+          "price": 7,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "cerveza-cusquena-620",
+          "name": {
+            "es": "Cusqueña · 620 ml",
+            "en": "Cusqueña · 620 ml"
+          },
+          "price": 14,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "cerveza-cusquena-270",
+          "name": {
+            "es": "Cusqueña · 270 ml",
+            "en": "Cusqueña · 270 ml"
+          },
+          "price": 8,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "cerveza-cusquena-cero",
+          "name": {
+            "es": "Cusqueña Cero",
+            "en": "Cusqueña Cero"
+          },
+          "price": 8,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        }
+      ]
+    },
+    {
+      "id": "otras-bebidas",
+      "name": {
+        "es": "Otras bebidas",
+        "en": "Other drinks"
+      },
+      "dishes": [
+        {
+          "id": "bebidas-gaseosa",
+          "name": {
+            "es": "Gaseosa",
+            "en": "Soft drink"
+          },
+          "price": 5,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "bebidas-electrolyte",
+          "name": {
+            "es": "Electrolyte",
+            "en": "Electrolyte drink"
+          },
+          "price": 7,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
         }
       ]
     }

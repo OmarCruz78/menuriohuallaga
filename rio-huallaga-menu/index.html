@@ -5,82 +5,76 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#18382e">
 <meta name="description" content="Carta digital del restaurante Hotel Río Huallaga, Yurimaguas.">
-<title>Sabores del Huallaga · Carta del restaurante</title>
+<title>Restaurant Río Huallaga · Carta digital</title>
 <link rel="stylesheet" href="css/styles.css">
 <script src="js/app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#menu" data-i18n="skip">Ir a la carta</a>
 <header class="top">
-  <a class="brand" href="#" aria-label="Hotel Río Huallaga"><span class="brand-mark" aria-hidden="true">RH</span><span>HOTEL<br><strong>RÍO HUALLAGA</strong></span></a>
-  <div class="top-actions"><div class="languages" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><button class="cart-toggle" id="open-cart" type="button"><span data-i18n="selection">Mi selección</span> <span id="badge">0</span></button></div>
+  <a class="brand" href="#menu" data-i18n="menuNav">Carta</a>
+  <div class="top-actions"><div class="languages" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><button class="cart-toggle" id="open-cart" type="button"><span data-i18n="selection">Mi pedido</span> <span id="badge">0</span></button></div>
 </header>
 <section class="hero" aria-labelledby="hero-title">
-  <div class="hero-copy">
-    <p class="eyebrow">YURIMAGUAS · LORETO · PERÚ</p>
-    <h1 id="hero-title" data-i18n="hero">Sabores del<br>Huallaga</h1>
-    <p data-i18n="intro">Descubre nuestra carta, desde los sabores regionales de la Amazonía hasta los clásicos de la cocina peruana.</p>
-    <a class="primary" href="#menu" data-i18n="explore">Explorar la carta ↓</a>
+  <div class="hero-content">
+    <img src="images/logo-restaurant.webp" class="hero-logo" alt="Restaurant Río Huallaga" width="1000" height="417" fetchpriority="high">
+    <h1 id="hero-title" data-i18n="hero">Cocina amazónica y peruana</h1>
   </div>
-  <div class="hero-image" role="img" aria-label="Pescado a la hoja, imagen de la carta original"></div>
 </section>
 <main id="menu" class="menu">
-  <div class="menu-head"><div><p class="eyebrow" data-i18n="kicker">RESTAURANTE</p><h2 data-i18n="menu">Nuestra carta</h2></div><button class="text-button" id="open-original" data-i18n="original">Ver carta original ↗</button></div>
+  <div class="menu-head"><h2 data-i18n="menu">Nuestra carta</h2><div class="original-actions"><a class="download-link" href="documents/carta-original.pdf" download="Carta-Rio-Huallaga.pdf" data-i18n="download">Descargar carta original · PDF</a></div></div>
   <div class="filters"><label class="search-label" for="search"><span aria-hidden="true">⌕</span><input id="search" type="search" autocomplete="off" placeholder="Buscar platos o ingredientes..."></label><label class="sort-label"><span data-i18n="sort">Orden:</span> <select id="sort"><option value="default" data-i18n="sortDefault">De la carta</option><option value="low" data-i18n="sortLow">Menor precio</option><option value="high" data-i18n="sortHigh">Mayor precio</option></select></label></div>
-  <nav id="categories" class="categories" aria-label="Categorías"></nav>
-  <div class="results-head"><h2 id="category-title"></h2><p id="result-count" role="status"></p></div>
+  <div class="category-field"><label for="categories" data-i18n="categories">Categorías</label><select id="categories" aria-label="Categorías"><option value="all" data-i18n="all">Toda la carta</option></select></div>
+  <p id="beverage-notice" class="beverage-notice" data-i18n="beverageNotice">Los precios de las bebidas son referenciales y están sujetos a confirmación.</p>
+  <div class="results-head"><p id="result-count" role="status"></p></div>
   <div id="dishes" class="dishes"><p data-i18n="loading">Cargando carta…</p></div>
 </main>
 <footer><strong>HOTEL RÍO HUALLAGA</strong><span>Yurimaguas, Loreto, Perú</span><p data-i18n="note">Precios en soles peruanos. Consulta al personal por disponibilidad y alergias.</p></footer>
-<div id="mobile-cart" class="mobile-cart" hidden><button id="mobile-open" class="primary" type="button"><span data-i18n="selection">Mi selección</span><span id="mobile-total"></span></button></div>
+<div id="mobile-cart" class="mobile-cart" hidden><button id="mobile-open" class="primary" type="button"><span data-i18n="selection">Mi pedido</span><span id="mobile-total"></span></button></div>
 <dialog id="cart-dialog">
- <div class="dialog-head"><h2 data-i18n="selection">Mi selección</h2><button class="close" data-close="cart-dialog" aria-label="Cerrar / Close">×</button></div>
+ <div class="dialog-head"><h2 data-i18n="selection">Mi pedido</h2><button class="close" data-close="cart-dialog" aria-label="Cerrar / Close">×</button></div>
  <div id="cart-items"></div>
  <div class="cart-summary"><span data-i18n="total">Total referencial</span><strong id="cart-total">S/ 0.00</strong></div>
   <form id="order-form" class="order-form">
 
-    <h3>Datos del pedido</h3>
+    <h3 data-i18n="orderData">Datos del pedido</h3>
 
-    <label for="customer-name">Nombre del cliente</label>
-    <input type="text" id="customer-name" required>
+    <label for="customer-name" data-i18n="customer">Nombre del cliente</label>
+    <input type="text" id="customer-name" autocomplete="name" required maxlength="100">
 
-    <label for="order-type">Modalidad del pedido</label>
+    <label for="order-type" data-i18n="orderType">Modalidad del pedido</label>
     <select id="order-type">
-        <option value="restaurant">Consumo en restaurante</option>
-        <option value="room">Servicio a la habitación</option>
-        <option value="delivery">Delivery a domicilio</option>
+        <option value="restaurant" data-i18n="restaurant">Consumo en restaurante</option>
+        <option value="room" data-i18n="room">Servicio a la habitación</option>
+        <option value="delivery" data-i18n="delivery">Delivery a domicilio</option>
     </select>
 
     <div id="room-fields" hidden>
-        <label for="room-number">Número de habitación</label>
-        <input type="text" id="room-number" inputmode="numeric">
+        <label for="room-number" data-i18n="roomNumber">Número de habitación</label>
+        <input type="text" id="room-number" inputmode="numeric" maxlength="20">
     </div>
 
     <div id="delivery-fields" hidden>
-        <label for="delivery-address">Dirección de entrega</label>
-        <input type="text" id="delivery-address">
+        <label for="delivery-address" data-i18n="address">Dirección de entrega</label>
+        <input type="text" id="delivery-address" autocomplete="street-address" maxlength="240">
 
-        <label for="delivery-reference">Referencia</label>
-        <input type="text" id="delivery-reference">
+        <label for="delivery-reference" data-i18n="reference">Referencia</label>
+        <input type="text" id="delivery-reference" maxlength="180">
     </div>
 
-    <label for="order-notes">Observaciones</label>
-    <textarea id="order-notes" rows="3"
+    <label for="order-notes" data-i18n="notes">Observaciones</label>
+    <textarea id="order-notes" rows="3" maxlength="400"
         placeholder="Indicaciones adicionales..."></textarea>
 
-    <button type="submit" class="whatsapp-button">
+    <button type="submit" class="whatsapp-button" data-i18n="send">
         Enviar pedido por WhatsApp
     </button>
 
 </form>
 
- <p class="small" data-i18n="cartNote">Muestra esta selección al personal. No se envía ningún pedido automáticamente.</p>
- <div class="cart-buttons"><button id="copy" class="primary" data-i18n="copy">Copiar selección</button><button id="clear" class="text-button" data-i18n="clear">Vaciar selección</button></div><p id="copy-status" role="status"></p>
-</dialog>
-<dialog id="original-dialog" class="original-dialog">
- <div class="dialog-head"><h2 data-i18n="originalTitle">Carta original</h2><button class="close" data-close="original-dialog" aria-label="Cerrar / Close">×</button></div>
- <div class="original-nav"><button id="prev" aria-label="Anterior / Previous">←</button><span id="page-count"></span><button id="next" aria-label="Siguiente / Next">→</button></div>
- <img id="original-img" alt="Página de la carta original">
+ <div id="order-feedback" class="order-feedback" hidden><p role="status" data-i18n="ready">Tu pedido está listo. Completa el envío en WhatsApp.</p><a id="reopen-whatsapp" class="text-button" target="_blank" rel="noopener noreferrer" data-i18n="reopen">Abrir WhatsApp de nuevo</a><button type="button" id="new-order" class="primary" data-i18n="newOrder">Iniciar nuevo pedido</button><button type="button" id="continue-order" class="text-button" data-i18n="continueOrder">Continuar editando</button></div>
+ <p class="small" data-i18n="cartNote">El pedido se prepara aquí. Completa el envío en WhatsApp; el restaurante deberá confirmarlo.</p>
+ <div class="cart-buttons"><button id="clear" class="text-button" data-i18n="clear">Eliminar selección</button></div><p id="copy-status" role="status"></p>
 </dialog>
 <noscript>Activa JavaScript para consultar la carta digital. / Enable JavaScript to browse the digital menu.</noscript>
 </body>
