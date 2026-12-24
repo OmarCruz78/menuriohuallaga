@@ -1,0 +1,1433 @@
+{
+  "restaurant": "Hotel Río Huallaga",
+  "currency": "PEN",
+  "categories": [
+    {
+      "id": "regional",
+      "name": {
+        "es": "Platos regionales",
+        "en": "Regional dishes"
+      },
+      "dishes": [
+        {
+          "id": "regional-01",
+          "name": {
+            "es": "Caldo de gallina de chacra o criollo",
+            "en": "Farm-raised hen soup"
+          },
+          "price": 30,
+          "description": {
+            "es": "1/8 de gallina.",
+            "en": "1/8 of a hen."
+          },
+          "variants": [],
+          "source": "regional.webp"
+        },
+        {
+          "id": "regional-02",
+          "name": {
+            "es": "Juane de gallina",
+            "en": "Hen juane"
+          },
+          "price": 25,
+          "description": {
+            "es": "Arroz, especias amazónicas y 1/8 de gallina, cocidos en hojas de bijao.",
+            "en": "Rice, Amazonian spices and 1/8 of a hen, cooked in bijao leaves."
+          },
+          "variants": [],
+          "source": "regional.webp",
+          "featured": true,
+          "image": "images/platos/referencia-4.webp",
+          "imageReferential": true
+        },
+        {
+          "id": "regional-03",
+          "name": {
+            "es": "Pescado a la hoja",
+            "en": "Leaf-wrapped fish"
+          },
+          "price": 40,
+          "description": {
+            "es": "Paiche o doncella.",
+            "en": "Arapaima or doncella catfish."
+          },
+          "variants": [
+            {
+              "es": "Paiche",
+              "en": "Arapaima"
+            },
+            {
+              "es": "Doncella",
+              "en": "Doncella catfish"
+            }
+          ],
+          "source": "regional.webp",
+          "featured": true,
+          "image": "images/platos/referencia-3.webp",
+          "imageReferential": true
+        },
+        {
+          "id": "regional-04",
+          "name": {
+            "es": "Mixto regional",
+            "en": "Amazonian mixed platter"
+          },
+          "price": 40,
+          "description": {
+            "es": "Chorizo, cecina, patacones o tacacho.",
+            "en": "Sausage, smoked pork and fried plantains or tacacho."
+          },
+          "variants": [
+            {
+              "es": "Patacones",
+              "en": "Fried plantains"
+            },
+            {
+              "es": "Tacacho",
+              "en": "Tacacho"
+            }
+          ],
+          "source": "regional.webp",
+          "featured": true,
+          "image": "images/platos/referencia-2.webp",
+          "imageReferential": true
+        },
+        {
+          "id": "regional-05",
+          "name": {
+            "es": "Gamitana",
+            "en": "Gamitana (tambaqui fish)"
+          },
+          "price": 40,
+          "description": {
+            "es": "Frita o a la hoja.",
+            "en": "Fried or leaf-wrapped."
+          },
+          "variants": [
+            {
+              "es": "Frita",
+              "en": "Fried"
+            },
+            {
+              "es": "A la hoja",
+              "en": "Leaf-wrapped"
+            }
+          ],
+          "source": "regional.webp"
+        },
+        {
+          "id": "regional-06",
+          "name": {
+            "es": "Costillas a la BBQ",
+            "en": "BBQ ribs"
+          },
+          "price": 45,
+          "description": {
+            "es": "Costillas ahumadas.",
+            "en": "Smoked ribs."
+          },
+          "variants": [],
+          "source": "regional.webp"
+        },
+        {
+          "id": "regional-07",
+          "name": {
+            "es": "Nina juane de gallina de chacra",
+            "en": "Farm-raised hen nina juane"
+          },
+          "price": 35,
+          "description": {
+            "es": "1/8 de gallina, huevos batidos y arroz envueltos en hoja.",
+            "en": "1/8 of a hen, beaten eggs and rice wrapped in leaves."
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "regional-08",
+          "name": {
+            "es": "Chaufa regional",
+            "en": "Amazonian fried rice"
+          },
+          "price": 40,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "regional-09",
+          "name": {
+            "es": "Sudado de pescado",
+            "en": "Doncella catfish stew"
+          },
+          "price": 45,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        }
+      ]
+    },
+    {
+      "id": "pescados",
+      "name": {
+        "es": "Pescados y mariscos",
+        "en": "Fish & seafood"
+      },
+      "dishes": [
+        {
+          "id": "pescados-01",
+          "name": {
+            "es": "Parihuela",
+            "en": "Parihuela — Peruvian seafood soup"
+          },
+          "price": 50,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "pescados.webp"
+        },
+        {
+          "id": "pescados-02",
+          "name": {
+            "es": "Jalea mixta",
+            "en": "Mixed fried seafood"
+          },
+          "price": 50,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "pescados.webp"
+        },
+        {
+          "id": "pescados-03",
+          "name": {
+            "es": "Ceviche mixto",
+            "en": "Mixed seafood ceviche"
+          },
+          "price": 50,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "pescados.webp"
+        },
+        {
+          "id": "pescados-04",
+          "name": {
+            "es": "Ceviche de pescado",
+            "en": "Fish ceviche"
+          },
+          "price": 40,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "pescados.webp",
+          "featured": true,
+          "image": "images/platos/referencia-5.webp",
+          "imageReferential": true
+        },
+        {
+          "id": "pescados-05",
+          "name": {
+            "es": "Ceviche carretillero",
+            "en": "Street-style squid ceviche"
+          },
+          "price": 45,
+          "description": {
+            "es": "Ceviche de pota con chicharrón de pota.",
+            "en": "Squid ceviche with crispy fried squid."
+          },
+          "variants": [],
+          "source": "pescados.webp"
+        },
+        {
+          "id": "pescados-06",
+          "name": {
+            "es": "Leche de tigre con chicharrón de pota",
+            "en": "Leche de tigre with crispy squid"
+          },
+          "price": 30,
+          "description": {
+            "es": "Marinado de pescado y limón con pota frita.",
+            "en": "Fish and lime marinade with fried breaded squid."
+          },
+          "variants": [],
+          "source": "pescados.webp"
+        },
+        {
+          "id": "pescados-07",
+          "name": {
+            "es": "Chicharrón de pescado",
+            "en": "Crispy fried fish"
+          },
+          "price": 45,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "pescados.webp"
+        },
+        {
+          "id": "pescados-08",
+          "name": {
+            "es": "Pescado a la plancha",
+            "en": "Grilled fish"
+          },
+          "price": 40,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "pescados.webp"
+        },
+        {
+          "id": "pescados-09",
+          "name": {
+            "es": "Pescado a la plancha en salsa",
+            "en": "Grilled fish in sauce"
+          },
+          "price": 45,
+          "description": {
+            "es": "Champiñones, al ajo o al Río Huallaga.",
+            "en": "Mushroom, garlic or Huallaga River style."
+          },
+          "variants": [
+            {
+              "es": "Champiñones",
+              "en": "Mushroom"
+            },
+            {
+              "es": "Al ajo",
+              "en": "Garlic"
+            },
+            {
+              "es": "Al Río Huallaga",
+              "en": "Huallaga River style"
+            }
+          ],
+          "source": "pescados.webp"
+        },
+        {
+          "id": "pescados-10",
+          "name": {
+            "es": "Ceviche de doncella o paiche",
+            "en": "Doncella or arapaima ceviche"
+          },
+          "price": 45,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [
+            {
+              "es": "Doncella",
+              "en": "Doncella"
+            },
+            {
+              "es": "Paiche",
+              "en": "Arapaima"
+            }
+          ],
+          "source": "pescados.webp"
+        }
+      ]
+    },
+    {
+      "id": "carnes",
+      "name": {
+        "es": "Carnes",
+        "en": "Meat"
+      },
+      "dishes": [
+        {
+          "id": "carnes-01",
+          "name": {
+            "es": "Medallón de lomo en salsa a la pimienta",
+            "en": "Beef tenderloin medallion in pepper sauce"
+          },
+          "price": 48,
+          "description": {
+            "es": "También en salsa de maracuyá, vino o champiñones.",
+            "en": "Also available with passion fruit, wine or mushroom sauce."
+          },
+          "variants": [
+            {
+              "es": "Pimienta",
+              "en": "Pepper"
+            },
+            {
+              "es": "Maracuyá",
+              "en": "Passion fruit"
+            },
+            {
+              "es": "Vino",
+              "en": "Wine"
+            },
+            {
+              "es": "Champiñones",
+              "en": "Mushroom"
+            }
+          ],
+          "source": "carnes.webp"
+        },
+        {
+          "id": "carnes-02",
+          "name": {
+            "es": "Lomo saltado",
+            "en": "Peruvian stir-fried beef tenderloin"
+          },
+          "price": 48,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "carnes.webp",
+          "featured": true,
+          "image": "images/platos/referencia-1.webp",
+          "imageReferential": true
+        },
+        {
+          "id": "carnes-03",
+          "name": {
+            "es": "Lomo a lo pobre",
+            "en": "Beef tenderloin a lo pobre"
+          },
+          "price": 55,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "carnes.webp"
+        },
+        {
+          "id": "carnes-04",
+          "name": {
+            "es": "Seco de cabrito",
+            "en": "Goat stew"
+          },
+          "price": 45,
+          "description": {
+            "es": "Guiso de cabrito con salsa de cilantro, arvejas, zanahorias y papas.",
+            "en": "Goat stew with cilantro sauce, peas, carrots and potatoes."
+          },
+          "variants": [],
+          "source": "carnes.webp"
+        }
+      ]
+    },
+    {
+      "id": "cerdo",
+      "name": {
+        "es": "Cerdo",
+        "en": "Pork"
+      },
+      "dishes": [
+        {
+          "id": "cerdo-01",
+          "name": {
+            "es": "Chuleta de cerdo",
+            "en": "Pork chop"
+          },
+          "price": 35,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "carnes.webp"
+        },
+        {
+          "id": "cerdo-02",
+          "name": {
+            "es": "Chicharrón de chancho",
+            "en": "Crispy pork"
+          },
+          "price": 30,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "carnes.webp"
+        }
+      ]
+    },
+    {
+      "id": "pollo",
+      "name": {
+        "es": "Pollo",
+        "en": "Chicken"
+      },
+      "dishes": [
+        {
+          "id": "pollo-01",
+          "name": {
+            "es": "Saltado de pollo",
+            "en": "Stir-fried chicken"
+          },
+          "price": 35,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "pollo.webp"
+        },
+        {
+          "id": "pollo-02",
+          "name": {
+            "es": "Pollo a lo pobre",
+            "en": "Stir-fried chicken with fried egg"
+          },
+          "price": 40,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "pollo.webp"
+        },
+        {
+          "id": "pollo-03",
+          "name": {
+            "es": "Cordon bleu",
+            "en": "Chicken cordon bleu"
+          },
+          "price": 45,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "pollo.webp"
+        },
+        {
+          "id": "pollo-04",
+          "name": {
+            "es": "Milanesa de pollo",
+            "en": "Breaded fried chicken"
+          },
+          "price": 40,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "pollo.webp"
+        },
+        {
+          "id": "pollo-05",
+          "name": {
+            "es": "Chicharrón de pollo",
+            "en": "Crispy fried chicken"
+          },
+          "price": 35,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "pollo.webp"
+        },
+        {
+          "id": "pollo-06",
+          "name": {
+            "es": "Pechuga a la plancha",
+            "en": "Grilled chicken breast"
+          },
+          "price": 35,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "pollo.webp"
+        },
+        {
+          "id": "pollo-07",
+          "name": {
+            "es": "Filete de pollo en salsa",
+            "en": "Chicken fillet in sauce"
+          },
+          "price": 40,
+          "description": {
+            "es": "Champiñones, al ajo o Río Huallaga.",
+            "en": "Mushroom, garlic or Huallaga River style."
+          },
+          "variants": [
+            {
+              "es": "Champiñones",
+              "en": "Mushroom"
+            },
+            {
+              "es": "Al ajo",
+              "en": "Garlic"
+            },
+            {
+              "es": "Río Huallaga",
+              "en": "Huallaga River style"
+            }
+          ],
+          "source": "pollo.webp"
+        },
+        {
+          "id": "pollo-08",
+          "name": {
+            "es": "Dieta de pollo",
+            "en": "Chicken noodle soup"
+          },
+          "price": 25,
+          "description": {
+            "es": "Pechuga de pollo, cabello de ángel, apio y zanahoria.",
+            "en": "Chicken breast, angel hair pasta, celery and carrot."
+          },
+          "variants": [],
+          "source": "pollo.webp"
+        }
+      ]
+    },
+    {
+      "id": "arroces",
+      "name": {
+        "es": "Arroces",
+        "en": "Rice"
+      },
+      "dishes": [
+        {
+          "id": "arroces-01",
+          "name": {
+            "es": "Arroz con mariscos",
+            "en": "Seafood rice"
+          },
+          "price": 48,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "arroz.webp"
+        },
+        {
+          "id": "arroces-02",
+          "name": {
+            "es": "Arroz con pato y huancaína",
+            "en": "Duck rice with Huancaína sauce"
+          },
+          "price": 50,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "arroz.webp"
+        },
+        {
+          "id": "arroces-03",
+          "name": {
+            "es": "Chaufa de pollo",
+            "en": "Peruvian-style chicken fried rice"
+          },
+          "price": 35,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "arroz.webp"
+        },
+        {
+          "id": "arroces-04",
+          "name": {
+            "es": "Chaufa con lomo saltado",
+            "en": "Fried rice with stir-fried beef"
+          },
+          "price": 45,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "arroz.webp"
+        },
+        {
+          "id": "arroces-05",
+          "name": {
+            "es": "Tacu tacu con lomo saltado",
+            "en": "Tacu tacu with stir-fried beef"
+          },
+          "price": 48,
+          "description": {
+            "es": "Arroz y frejoles canarios con lomo saltado, cebolla, tomate y especias.",
+            "en": "Rice and canary beans with stir-fried beef, onion, tomato and spices."
+          },
+          "variants": [],
+          "source": "arroz.webp"
+        }
+      ]
+    },
+    {
+      "id": "piqueos",
+      "name": {
+        "es": "Piqueos",
+        "en": "Small plates"
+      },
+      "dishes": [
+        {
+          "id": "piqueos-01",
+          "name": {
+            "es": "Alitas",
+            "en": "Chicken wings"
+          },
+          "price": 25,
+          "description": {
+            "es": "BBQ, maracuyá, crocantes, acevichadas o charapita.",
+            "en": "BBQ, passion fruit, crispy, ceviche-style or charapita chili."
+          },
+          "variants": [
+            {
+              "es": "BBQ",
+              "en": "BBQ"
+            },
+            {
+              "es": "Maracuyá",
+              "en": "Passion fruit"
+            },
+            {
+              "es": "Crocantes",
+              "en": "Crispy"
+            },
+            {
+              "es": "Acevichadas",
+              "en": "Ceviche-style"
+            },
+            {
+              "es": "Charapita",
+              "en": "Charapita chili"
+            }
+          ],
+          "source": "piqueos-pastas.webp"
+        },
+        {
+          "id": "piqueos-02",
+          "name": {
+            "es": "Patacones al Río Huallaga / Chalaca",
+            "en": "Huallaga River / Chalaca-style plantains"
+          },
+          "price": 25,
+          "description": {
+            "es": "Salsa blanca con chorizo y cecina (según carta).",
+            "en": "White sauce with sausage and smoked pork (as listed)."
+          },
+          "variants": [
+            {
+              "es": "Río Huallaga",
+              "en": "Huallaga River style"
+            },
+            {
+              "es": "Chalaca",
+              "en": "Chalaca style"
+            }
+          ],
+          "source": "piqueos-pastas.webp",
+          "featured": true,
+          "image": "images/platos/referencia-6.webp",
+          "imageReferential": true
+        }
+      ]
+    },
+    {
+      "id": "pastas",
+      "name": {
+        "es": "Pastas",
+        "en": "Pasta"
+      },
+      "dishes": [
+        {
+          "id": "pastas-01",
+          "name": {
+            "es": "Bolognesa",
+            "en": "Bolognese pasta"
+          },
+          "price": 35,
+          "description": {
+            "es": "Carne molida, pasta de tomate y queso.",
+            "en": "Ground beef, tomato paste and cheese."
+          },
+          "variants": [],
+          "source": "piqueos-pastas.webp"
+        },
+        {
+          "id": "pastas-02",
+          "name": {
+            "es": "A lo Alfredo",
+            "en": "Alfredo-style pasta"
+          },
+          "price": 30,
+          "description": {
+            "es": "Salsa bechamel con jamón y champiñones.",
+            "en": "Béchamel sauce with ham and mushrooms."
+          },
+          "variants": [],
+          "source": "piqueos-pastas.webp"
+        },
+        {
+          "id": "pastas-03",
+          "name": {
+            "es": "Tallarín saltado de carne",
+            "en": "Stir-fried beef noodles"
+          },
+          "price": 40,
+          "description": {
+            "es": "Lomo saltado con verduras.",
+            "en": "Stir-fried beef with vegetables."
+          },
+          "variants": [],
+          "source": "piqueos-pastas.webp"
+        },
+        {
+          "id": "pastas-04",
+          "name": {
+            "es": "Al pesto con lomo apanado",
+            "en": "Pesto pasta with breaded beef"
+          },
+          "price": 45,
+          "description": {
+            "es": "Salsa de albahaca y espinaca.",
+            "en": "Basil and spinach sauce."
+          },
+          "variants": [],
+          "source": "piqueos-pastas.webp"
+        },
+        {
+          "id": "pastas-05",
+          "name": {
+            "es": "A la huancaína con lomo fino",
+            "en": "Huancaína pasta with beef tenderloin"
+          },
+          "price": 45,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "piqueos-pastas.webp"
+        }
+      ]
+    },
+    {
+      "id": "ensaladas",
+      "name": {
+        "es": "Ensaladas",
+        "en": "Salads"
+      },
+      "dishes": [
+        {
+          "id": "ensaladas-01",
+          "name": {
+            "es": "Mixta",
+            "en": "Mixed salad"
+          },
+          "price": 20,
+          "description": {
+            "es": "Lechuga, tomate, zanahoria, palta y palmito.",
+            "en": "Lettuce, tomato, carrot, avocado and heart of palm."
+          },
+          "variants": [],
+          "source": "ensaladas-entradas.webp"
+        },
+        {
+          "id": "ensaladas-02",
+          "name": {
+            "es": "Palmito y palta",
+            "en": "Heart of palm and avocado salad"
+          },
+          "price": 20,
+          "description": {
+            "es": "Verduras frescas.",
+            "en": "Fresh vegetables."
+          },
+          "variants": [],
+          "source": "ensaladas-entradas.webp"
+        },
+        {
+          "id": "ensaladas-03",
+          "name": {
+            "es": "César especial",
+            "en": "Special Caesar salad"
+          },
+          "price": 30,
+          "description": {
+            "es": "Lechuga, espinaca, crotones, pollo, atún y parmesano.",
+            "en": "Lettuce, spinach, croutons, chicken, tuna and Parmesan."
+          },
+          "variants": [],
+          "source": "ensaladas-entradas.webp"
+        }
+      ]
+    },
+    {
+      "id": "entradas",
+      "name": {
+        "es": "Entradas",
+        "en": "Starters"
+      },
+      "dishes": [
+        {
+          "id": "entradas-01",
+          "name": {
+            "es": "Papa a la huancaína",
+            "en": "Potatoes in Huancaína sauce"
+          },
+          "price": 25,
+          "description": {
+            "es": "Salsa a base de ají amarillo, queso y leche.",
+            "en": "Yellow chili, cheese and milk sauce."
+          },
+          "variants": [],
+          "source": "ensaladas-entradas.webp"
+        },
+        {
+          "id": "entradas-02",
+          "name": {
+            "es": "Sopa criolla",
+            "en": "Creole soup"
+          },
+          "price": 28,
+          "description": {
+            "es": "Carne molida, huevo, leche y cabello de ángel.",
+            "en": "Ground beef, egg, milk and angel hair pasta."
+          },
+          "variants": [],
+          "source": "ensaladas-entradas.webp"
+        },
+        {
+          "id": "entradas-03",
+          "name": {
+            "es": "Causa acevichada",
+            "en": "Ceviche-style causa"
+          },
+          "price": 30,
+          "description": {
+            "es": "Capas de papa sazonada con relleno de pollo al estilo acevichado.",
+            "en": "Layers of seasoned mashed potatoes with ceviche-style chicken filling."
+          },
+          "variants": [],
+          "source": "ensaladas-entradas.webp"
+        }
+      ]
+    },
+    {
+      "id": "saludables",
+      "name": {
+        "es": "Comidas saludables",
+        "en": "Healthy meals"
+      },
+      "dishes": [
+        {
+          "id": "saludables-01",
+          "name": {
+            "es": "Pollo al vapor",
+            "en": "Steamed chicken"
+          },
+          "price": 35,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "saludables-02",
+          "name": {
+            "es": "Pescado a la plancha con verduras salteadas",
+            "en": "Grilled fish with sautéed vegetables"
+          },
+          "price": 40,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "saludables-03",
+          "name": {
+            "es": "Tallarín saltado con verduras",
+            "en": "Stir-fried vegetable noodles"
+          },
+          "price": 30,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        }
+      ]
+    },
+    {
+      "id": "guarniciones",
+      "name": {
+        "es": "Guarniciones",
+        "en": "Sides"
+      },
+      "dishes": [
+        {
+          "id": "guarniciones-01",
+          "name": {
+            "es": "Palta",
+            "en": "Avocado"
+          },
+          "price": 10,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "guarniciones-02",
+          "name": {
+            "es": "Ensalada fresca",
+            "en": "Fresh salad"
+          },
+          "price": 10,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "guarniciones-03",
+          "name": {
+            "es": "Papa frita",
+            "en": "French fries"
+          },
+          "price": 10,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "guarniciones-04",
+          "name": {
+            "es": "Yuca frita",
+            "en": "Fried cassava"
+          },
+          "price": 8,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "guarniciones-05",
+          "name": {
+            "es": "Patacones",
+            "en": "Fried plantains"
+          },
+          "price": 8,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "guarniciones-06",
+          "name": {
+            "es": "Tacacho",
+            "en": "Mashed fried plantains"
+          },
+          "price": 10,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "guarniciones-07",
+          "name": {
+            "es": "Maduro frito",
+            "en": "Fried sweet plantains"
+          },
+          "price": 8,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "guarniciones-08",
+          "name": {
+            "es": "Papa dorada",
+            "en": "Golden potatoes"
+          },
+          "price": 8,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "guarniciones-09",
+          "name": {
+            "es": "Camote cocido",
+            "en": "Boiled sweet potato"
+          },
+          "price": 7,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "guarniciones-10",
+          "name": {
+            "es": "Yuca sancochada",
+            "en": "Boiled cassava"
+          },
+          "price": 7,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        },
+        {
+          "id": "guarniciones-11",
+          "name": {
+            "es": "Arroz blanco",
+            "en": "White rice"
+          },
+          "price": 6,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "source": "regional-cont.webp"
+        }
+      ]
+    },
+    {
+      "id": "jugos",
+      "name": {
+        "es": "Jugos y refrescos",
+        "en": "Juices & fruit drinks"
+      },
+      "dishes": [
+        {
+          "id": "jugos-1-jarra",
+          "name": {
+            "es": "Cocona · jarra",
+            "en": "Cocona · pitcher"
+          },
+          "price": 18,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-1-media",
+          "name": {
+            "es": "Cocona · media jarra",
+            "en": "Cocona · half pitcher"
+          },
+          "price": 10,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-2-jarra",
+          "name": {
+            "es": "Maracuyá · jarra",
+            "en": "Passion fruit · pitcher"
+          },
+          "price": 18,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-2-media",
+          "name": {
+            "es": "Maracuyá · media jarra",
+            "en": "Passion fruit · half pitcher"
+          },
+          "price": 10,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-3-jarra",
+          "name": {
+            "es": "Aguajina · jarra",
+            "en": "Aguajina (aguaje fruit drink) · pitcher"
+          },
+          "price": 18,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-3-media",
+          "name": {
+            "es": "Aguajina · media jarra",
+            "en": "Aguajina (aguaje fruit drink) · half pitcher"
+          },
+          "price": 10,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-4-jarra",
+          "name": {
+            "es": "Camu camu · jarra",
+            "en": "Camu camu · pitcher"
+          },
+          "price": 18,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "jugos-4-media",
+          "name": {
+            "es": "Camu camu · media jarra",
+            "en": "Camu camu · half pitcher"
+          },
+          "price": 10,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        }
+      ]
+    },
+    {
+      "id": "cervezas",
+      "name": {
+        "es": "Cervezas",
+        "en": "Beers"
+      },
+      "dishes": [
+        {
+          "id": "cerveza-cristal-620",
+          "name": {
+            "es": "Cristal · 620 ml",
+            "en": "Cristal · 620 ml"
+          },
+          "price": 12,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "cerveza-cristal-270",
+          "name": {
+            "es": "Cristal · 270 ml",
+            "en": "Cristal · 270 ml"
+          },
+          "price": 7,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "cerveza-pilsen-620",
+          "name": {
+            "es": "Pilsen · 620 ml",
+            "en": "Pilsen · 620 ml"
+          },
+          "price": 12,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "cerveza-pilsen-270",
+          "name": {
+            "es": "Pilsen · 270 ml",
+            "en": "Pilsen · 270 ml"
+          },
+          "price": 7,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "cerveza-cusquena-620",
+          "name": {
+            "es": "Cusqueña · 620 ml",
+            "en": "Cusqueña · 620 ml"
+          },
+          "price": 14,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "cerveza-cusquena-270",
+          "name": {
+            "es": "Cusqueña · 270 ml",
+            "en": "Cusqueña · 270 ml"
+          },
+          "price": 8,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "cerveza-cusquena-cero",
+          "name": {
+            "es": "Cusqueña Cero",
+            "en": "Cusqueña Cero"
+          },
+          "price": 8,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        }
+      ]
+    },
+    {
+      "id": "otras-bebidas",
+      "name": {
+        "es": "Otras bebidas",
+        "en": "Other drinks"
+      },
+      "dishes": [
+        {
+          "id": "bebidas-gaseosa",
+          "name": {
+            "es": "Gaseosa",
+            "en": "Soft drink"
+          },
+          "price": 5,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        },
+        {
+          "id": "bebidas-electrolyte",
+          "name": {
+            "es": "Electrolyte",
+            "en": "Electrolyte drink"
+          },
+          "price": 7,
+          "description": {
+            "es": "",
+            "en": ""
+          },
+          "variants": [],
+          "priceReferential": true,
+          "source": "proposed"
+        }
+      ]
+    }
+  ]
+}
